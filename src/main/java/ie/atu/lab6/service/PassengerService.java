@@ -1,4 +1,11 @@
 package ie.atu.lab6.service;
 
-public class PassengerService {
+import ie.atu.lab6.model.Passenger;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class PassengerService
+{
+
 }
